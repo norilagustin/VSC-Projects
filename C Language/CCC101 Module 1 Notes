@@ -1,0 +1,255 @@
+﻿//Computer Programming 101 
+//Instructor: Phoebe Sudaria
+// 1st Level
+//
+//Introdution to Computer Programming
+//
+//Two types of Programming Language
+//
+//1. Low Level Language - are machine level and assembly level language.
+//2. High Level Language - Theses languages are machine independent; means it is portable. The language in this
+//   category is Pascal, Cobol, Fortran etc. High level languages are understood by machines.
+//
+//Three types of translator
+//
+//1. Compiler - translates the entire high-level program into machine code in one go.
+//2. Interpreter - translates a program line by line and executes it immediately.
+//3. Assembler - is used to translate assembly language programs into machine code 
+//
+//Integrated Development Environments (IDE)
+//
+//The process of editing, compiling, running, and debugging programs if often manage  by a single integrated 
+//application known as the IDE.
+//
+//Structure of C Language program:
+//
+//Comment Line
+//
+//Preprocessor Line
+//
+//Global Variable Declaration 
+//
+//main function()
+//
+//{ Local Variables; Statements 
+//
+// } User defined function
+//
+// Example Structure:
+#include <stdio.h>
+
+int main() {
+
+printf("Hello World\n");
+
+return 0;
+
+}
+//
+// Data Types:
+//
+//C programming supports basic data types such as int, float, and char.
+//Additional data types can be created using typedef or struct.
+//Each data type has a specific size and range of values.
+// 
+//Variables and Constants in C
+//
+//Variables - are used to store data in a computer's memory 
+//In C, variables must be declared with a specific data type before they can be used.
+//Variables can be assigned values, updated, and used in calculations.
+//
+//Constants - are fixed values that cannot be changed during program execution.
+//In C, constants are declared using the 'const' keyword.
+//Constants are often used to represent values that do not change, such as mathematical constants or configuration values.
+//
+//Operators in Programming
+//
+//Arithmetic Operators 
+//- Perform basic mathematical operations such as addition, subtraction, multiplication, and division.
+//Relational Operators
+//- Compare two values and return a boolean result indicating the relationship between them, such as equal to, greather than, or less than.
+//Logical Operators
+//- Are used to combine multiple conditions and evaluate them as a single boolean result, such as AND, OR, and NOT.
+//
+//Input Function in C
+//
+//scanf() - is a commonly used input function in C that allows users to input data from the keyboard.
+//getchar() - is another input function in C that reads a single character from the keyboard.
+//gets() - is an input function in C that reads a string from the keyboard.
+//
+//Output Function in C
+//
+//printf() - is used to print formatted output to the standard output (usually the console). 
+//It allows the programmer to display text, numbers, and other data types on the screen.
+//putchar() - is used to print a single character to the standard output. It takes a character as an argument and displays it on the screen.
+//puts() - is used to display a string of characters on the screen. It automatically appends a newline character at the end of the string.
+//
+//"int" Data type
+//- The int data type in C programming is used to store whole numbers.
+//Example:
+//int num = 10;
+//int sum = num1 + num2;
+//int result = calculateAverage();
+//
+//"float" Data Type 
+//- The float data type is used to store floating-point numbers with single precision.
+//Example:
+//float num1 = 3.14;
+//float num2 = -2.5;
+//float result = num1 + num2;
+//
+//"char" Data Type
+//- The char data type in C programming is used to store and manipulate single characters
+//Example:
+//1. Declaring and initializing a char variable: char grade = "A";
+//2. Printing a char variable: printf("Grade: %c\n", grade);
+//3. Comparing two char variables: if (grade == 'A') {
+//   printf("Excellent!"); } else { printf("Try harder!"); }
+//
+//Data Types Usage
+//
+//"int" Data Type
+#include <stdio.h>
+
+int main() {
+
+    int myInteger = 42;
+    printf("My integer is: %d\n", myInteger);
+    return 0; 
+}
+//"float" Data Type
+#include <stdio.h>
+
+int main() {
+
+    float myFloat = 3.14;
+    printf("My Float is: %f\n", myFloat);
+    return 0;
+}
+//"char" Data Type
+#include <stdio.h>
+
+int main() {
+
+    char myChar = 'A';
+    printf("My Character is: %c\n", myChar);
+    return 0;
+}
+//Enumerator Types
+//- allow the programmer to define a set of named constants that can be used in a program.
+#include <stdio.h> 
+
+enum DayOfWeek {
+    MONDAY,
+    TUESDAY,
+    WEDNESDAY,
+    THURSDAY,
+    FRIDAY,
+    SATURDAY,
+    SUNDAY
+};
+
+int main() {
+    enum DayOfWeek today = TUESDAY;
+    printf("Today is: %d\n", today);
+    return 0;
+
+    // Today is: 1
+    // 1 = Ture
+    // 0 = False
+}
+//Summary
+//- Understanding C programming Input and Output
+//- Functions is essential for developing applications.
+//- Data types such as int, float, and char are are fundamental buiding blocks in C programming.
+//- Examples of code demonstrate how to use these functions and data types effectively.
+//
+//
+//Variables 
+//- Variables have a type, such as int or float, which determines the kind of data they can store.
+//- In C, variables must be declared before they can be used.
+//
+//Declaring and Initializing Variables
+//
+// 1. Declaration: Before you can use a variable in C, you need to declare it.
+//To declare a variable, you need to specify its data type and name.
+//For example to declare an integer variable called "num":
+// 2. Initialization: Once you have declared a variable, you can initialize it with a value. To initialize a variable,
+//you need to assign a value to it using the assignment operator "="
+// 3. Declaration and Initialization: You can also declare and initialize a variable in a single statement.
+//    For Example:
+int num = 42, count = 0;
+//Code Example: Variables in C
+    int main() 
+    {
+        int age = 25;
+        float salary = 5000.50;
+        char grade = 'A';
+        return 0;
+    }
+//Constants in C
+//- Constants are values that cannot be changed during the execution of a program
+//- Constants can be of various types, such as integer constants, floating-point constants, character constants
+//  and string constants.
+//- In C programming, constants are defined using the 'const' keyword.
+//
+//Code Example:
+const int MAX_VALUE = 100; 
+const float PI = 3.14;
+const char NEW_LINE = "";
+//Integer Constants
+int decimal = 42; // Decimal integer constant
+int octal = 052; // Octal integer constant (prefix '0')
+//Floating-point Constants
+float decimal = 3.14; //Decimal floating-point constant
+//Character Constants:
+char character = 'A'; //Character Constant
+char escape = '\n'; //Escape sequence constant (newline)
+char special = '\t'; //Special character constant (tab)
+//String Constants
+char message[] = "Hello World!"; // String constant
+//
+//
+//Literals in C
+//- are fixed values that are directly used in the code
+//- Examples of literals include 42, 3.14, 'a', and "Hello World!".
+//- They can be of different types such as integer, floating-point, character, and string literals.
+//
+//Integer Literals
+int num1 = 42; //Decimal literal (base 10)
+int num2 = 0b101010; //Binary literal (base 2)
+int num3 = 052; //octal literal (base 8)
+int num4 = 0x2A; // hexadecimal literal (base 16)
+//Floating-point Literals
+float num = 3.14;
+// Character Literals
+char ch = 'A';
+//String Literals
+char str[] = "Hello, World!";
+//Code Example: Literals in C
+#include <stdio.h>
+    int main() {
+        int num = 42;
+        float pi = 3.14;
+        char ch = 'A';
+        char str[] = "Hello";
+        printf("%d\n", num);
+        printf("%f\n", pi);
+        pritnf("%c\n", ch);
+        printf("%s\n", str);
+        return 0;
+    }
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+
+

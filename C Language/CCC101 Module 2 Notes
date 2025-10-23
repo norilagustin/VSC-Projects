@@ -1,0 +1,158 @@
+﻿//Computer Programming 101
+//Instructor: Phoebe Sudaria
+//1st Level
+//
+//Introduction to Computer Programming 
+//
+//Arithmetic Expressions
+//- are the type of operators used to perform basic math operations like addition, subtraction, and multiplication.
+#include <stdio.h>
+int main() {
+
+    //Calculate the area of the triangle 
+    int sum = 10 + 20;
+
+    printf("%d", sum);
+    return 0;
+    
+    //Output: 30
+}
+//1. Binary Arithmetic Operators 
+//- Work on two operands. C provides 5 such operators for performing arithmetic functions which are as follows:
+//
+//Addition = Add two operands | + | | x + y |
+//Subtraction = Subtract the second operand from the first operand | - | | x - y |
+//Multiplication = Multiply two operands | * | | x * y |
+//Division = Divide the first operand by the second operand | / | | x / y |
+//Modulus = Calculate the remainder when the first operand is divided by the second operand | x & y |
+//
+//Example:
+//All arithmetic operators can be used with float and int types except the modulo operator that can only be used with integers
+#include <stdio.h>
+
+int main() {
+    int a = 10, b = 4, res;
+
+    // Addition 
+    res = a + b;
+    printf("a = b is %d\n", res);
+
+    // Subtraction 
+    res = a - b;
+    printf("a - b is %d\n", res);
+
+    // Multiplication 
+    res = a * b;
+    printf("a * b is %d\n", res);
+
+    // Division
+    res = a / b;
+    printf("a / b is %d\n", res);
+
+    // Modulus
+    res = a % b;
+    printf("a %% b is %d\n", res);
+    return 0;
+
+    Output:
+
+    a + b is 14 
+    a - b is 6
+    a * b is 40
+    a / b is 2
+    a % b is 2
+}
+//2. Unary Arithmetic Operators
+//- Work with a single operand
+//
+//Decrement - Decreases the integer value of the variable by one | -- | | --a or a-- |
+//Increment - Increases the integer value of the variable by one | ++a | | a++ |
+//Unary Plus - Returns the value of its operand | + | | +a |
+//Unary Minus - Returns the negative of the value of its operand | -a |
+//
+//Example:
+#include <stdio.h>
+
+int main() {
+    int a = 10, res;
+
+    //post-incrementing a
+    //res is assigned 10, a is not updated yet 
+    res = a++;
+    //a becomes 11 now
+
+    printf("a is %d, res is %d\n", a,res);
+
+    //post-decrement example:
+    //res is assigned 11, a is not updated yet
+    res = a--;
+    //a becomes 10 now
+    printf("a is %d, res is %d\n", a,res);
+
+    //pre-increment example:
+    //res is assigned 11 now since
+    //a is updated here itself
+    res = ++a;
+
+    //a and res have some values = 11
+    printf("a is %d, res is %d\n", a, res);
+
+    //pre-decrement example: 
+    //res is assigned 10 only since a is updated here 
+    //itself
+    res = --a;
+
+    //a and res have some values = 10
+    printf("a is %d, res is %d\n", a, res);
+
+    printf("+a is %d\n", +a);
+    printf("-a s %d", -a);
+
+    return 0;
+
+    Output:
+
+    a is 11, res is 10
+    a is 10, res is 11
+    a is 10, res is 11
+    a is 10, res is 10
+    +a is 10
+    -a is -10
+}
+//Multiple Operators is in a Single Expression 
+#include <stdio.h>
+int main() {
+    int var;
+
+    // expression with multiple operators 
+    var = 10 * 20 + 15 / 5;
+
+    printf("%d", var);
+    return 0;
+
+    Output: 203
+}
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
